@@ -1,0 +1,8 @@
+{
+  "name": "SUIVIS PRO",
+  "description": "An application to help evangelism teams record new souls, create outreach reports, and use a map system to find addresses. It features a Gemini-powered live assistant for conversational interactions and location-based queries, with data persisted using Firebase.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
